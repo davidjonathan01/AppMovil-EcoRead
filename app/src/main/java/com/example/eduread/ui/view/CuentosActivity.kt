@@ -56,7 +56,7 @@ class CuentosActivity : AppCompatActivity(), OnCardClickListener {
         intent.putExtra("cuento_id", card.idLib)
     */
     override fun onCardClick(card: Cuento) {
-        val userId = intent.getIntExtra("usuario_id", -1)//Agregué
+        val userId = intent.getIntExtra("git checkout david-v2", -1)//Agregué
         val intent = Intent(this, LecturaActivity::class.java).apply {
             putExtra("card_title", card.title)
             putExtra("card_text", card.text)

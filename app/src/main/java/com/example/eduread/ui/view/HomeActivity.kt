@@ -30,5 +30,12 @@ class HomeActivity : AppCompatActivity() {
             startActivity(intent)//intent2 ->intent
         }
 
+        //Agregado el 15/11/2025
+        val btnChatBot: Button = findViewById(R.id.buttonChatBot)
+        btnChatBot.setOnClickListener {
+            val intent = Intent(this, ChatBotActivity::class.java)
+            startActivity(intent)
+        }
+
     }
 }
